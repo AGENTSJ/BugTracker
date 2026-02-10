@@ -1,0 +1,17 @@
+<Solution>
+  <Folder Name="/src/" />
+  <Folder Name="/src/Core/" />
+  <Folder Name="/src/Core/Application/">
+    <Project Path="src/Core/Application/BugTracker.Application.csproj" />
+  </Folder>
+  <Folder Name="/src/Core/Domain/">
+    <Project Path="src/Core/Domain/BugTracker.Core.csproj" />
+  </Folder>
+  <Folder Name="/src/Infrastructure/" />
+  <Folder Name="/src/Infrastructure/Persistence/">
+    <Project Path="src/Infrastructure/Persistence/BugTracker.Infrastructure.Persistence.csproj" />
+  </Folder>
+  <Folder Name="/src/Infrastructure/Services/">
+    <Project Path="src/Infrastructure/Services/BugTracker.Infrastructure.Services.csproj" />
+  </Folder>
+</Solution>

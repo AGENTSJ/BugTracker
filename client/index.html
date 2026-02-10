@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BugTracker</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div id="app">
+        <!-- Navigation -->
+        <nav id="navbar" class="hidden">
+            <div class="nav-content">
+                <h1>BugTracker</h1>
+                <div class="nav-links">
+                    <span id="user-info"></span>
+                    <button id="logout-btn">Logout</button>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Auth Views -->
+        <div id="auth-container">
+            <div id="login-view" class="auth-box">
+                <h2>Login</h2>
+                <form id="login-form">
+                    <input type="email" id="login-email" placeholder="Email" required>
+                    <input type="password" id="login-password" placeholder="Password" required>
+                    <button type="submit">Login</button>
+                </form>
+                <p>Don't have an account? <a href="#" id="show-register">Register</a></p>
+            </div>
+
+            <div id="register-view" class="auth-box hidden">
+                <h2>Register</h2>
+                <form id="register-form">
+                    <input type="text" id="register-username" placeholder="Username" required>
+                    <input type="email" id="register-email" placeholder="Email" required>
+                    <input type="password" id="register-password" placeholder="Password" required>
+                    <select id="register-role">
+                        <option value="Reporter">Reporter</option>
+                        <option value="Developer">Developer</option>
+                        <option value="Admin">Admin</option>
+                    </select>
+                    <button type="submit">Register</button>
+                </form>
+                <p>Already have an account? <a href="#" id="show-login">Login</a></p>
+            </div>
+        </div>
+
+        <!-- Dashboard View -->
+        <div id="dashboard-view" class="hidden">
+            <div class="toolbar">
+                <h2>Dashboard</h2>
+                <button id="create-bug-btn" class="primary-btn">Report Bug</button>
+            </div>
+            
+            <div class="filters">
+                <select id="filter-status">
+                    <option value="">All Statuses</option>
+                    <option value="Open">Open</option>
+                    <option value="InProgress">In Progress</option>
+                    <option value="InReview">In Review</option>
+                    <option value="Resolved">Resolved</option>
+                    <option value="Closed">Closed</option>
+                </select>
+                <select id="filter-priority">
+                    <option value="">All Priorities</option>
+                    <option value="Low">Low</option>
+                    <option value="Medium">Medium</option>
+                    <option value="High">High</option>
+                    <option value="Critical">Critical</option>
+                </select>
+                <button id="apply-filters">Apply</button>
+            </div>
+
+            <div id="bug-list" class="grid-container">
+                <!-- Bugs will be injected here -->
+            </div>
+        </div>
+
+        <!-- Create/Edit Bug Modal -->
+        <div id="bug-modal" class="modal hidden">
+            <div class="modal-content">
+                <span class="close-modal">&times;</span>
+                <h2 id="modal-title">Report Bug</h2>
+                <form id="bug-form">
+                    <input type="hidden" id="bug-id">
+                    <input type="text" id="bug-title" placeholder="Title" required>
+                    <textarea id="bug-description" placeholder="Description" required></textarea>
+                    <select id="bug-priority" required>
+                        <option value="Low">Low</option>
+                        <option value="Medium">Medium</option>
+                        <option value="High">High</option>
+                        <option value="Critical">Critical</option>
+                    </select>
+                    <div id="status-group" class="hidden">
+                        <label>Status:</label>
+                        <select id="bug-status">
+                           <!-- Populated dynamically -->
+                        </select>
+                    </div>
+                    <button type="submit">Save</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/api.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>

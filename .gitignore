@@ -1,0 +1,94 @@
+##############################
+# OS / Editor junk
+##############################
+.DS_Store
+Thumbs.db
+ehthumbs.db
+*.swp
+*.swo
+*.user
+*.suo
+*.userosscache
+*.userprefs
+
+##############################
+# Visual Studio / VS Code
+##############################
+.vs/
+.vscode/*
+!.vscode/settings.json
+!.vscode/launch.json
+!.vscode/tasks.json
+
+##############################
+# .NET / ASP.NET Core
+##############################
+bin/
+obj/
+out/
+*.dll
+*.exe
+*.pdb
+*.cache
+*.log
+
+# Rider / ReSharper
+.idea/
+*.DotSettings.user
+
+##############################
+# ASP.NET Core configs
+##############################
+appsettings.Development.json
+appsettings.Local.json
+secrets.json
+
+##############################
+# Publish output
+##############################
+publish/
+wwwroot/dist/
+
+##############################
+# Node / Frontend (HTML/CSS/JS)
+##############################
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+##############################
+# Frontend build outputs
+##############################
+dist/
+build/
+coverage/
+
+##############################
+# Environment files
+##############################
+.env
+.env.local
+.env.development
+.env.production
+
+##############################
+# Logs
+##############################
+logs/
+*.log
+
+##############################
+# Temporary / Cache
+##############################
+.tmp/
+temp/
+.cache/
+
+##############################
+# SQLite / Local DB
+##############################
+*.db
+*.sqlite
+*.sqlite3
